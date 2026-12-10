@@ -23,8 +23,8 @@
 
 실제 로컬 검토본에서 다음 초안을 저장했다.
 
-- [Day 버전 9 확인 요청서](reports/card-policy-review-20261016/hana_day_offline-v9-inquiry.txt): 문서 차이 5개, 질문 9개.
-- [Deep Oil 버전 7 확인 요청서](reports/card-policy-review-20261016/shinhan_deep_oil_living-v7-inquiry.txt): 문서 차이 2개, 질문 6개.
+- [Day 버전 9 확인 요청서](../../../reports/card-policy-review-20261016/hana_day_offline-v9-inquiry.txt): 문서 차이 5개, 질문 9개.
+- [Deep Oil 버전 7 확인 요청서](../../../reports/card-policy-review-20261016/shinhan_deep_oil_living-v7-inquiry.txt): 문서 차이 2개, 질문 6개.
 
 카드사의 공식 개정 문서나 적용 대상·시행일·예외·계산 방식이 명시된 확인 근거를 확보한 뒤 원문 수집·추출·대조·계산 검증을 다시 해야 한다. 답변 내용이나 문의 발송 여부를 현재 기능이 자동으로 검증하지 않는다. 신규 근거가 생겨도 기존 기록을 덮어쓰지 않고 별도 근거로 보관해야 한다.
 

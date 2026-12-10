@@ -275,7 +275,7 @@
 - 최종 10건의 관련 원문 40/40, fileDown 첨부 18/18 확보를 유지했다. 무검토 파서 상태 8/40, 상세 완전 상태 0/10, 날짜 1/10, 명시 시각 0/2, 검토 사실 2/10이다. 이전 무검토 상태 지표에는 XLSX를 일반 ZIP으로 오인한 컨테이너 상태도 포함됐으므로 양식 전체 성공률로 해석하지 않는다.
 - 전체 회귀 368개와 추가 프로필 역할 이관 회귀 1개 통과, Python 컴파일/TypeScript 검사 통과. 프런트엔드는 출력 폴더 자동 정리를 끈 기본 압축 빌드가 통과했다. 기본 정리 경로의 Windows 종료 문제와 실제 브라우저 작성 동선 검증은 미완료다.
 - SQLite 읽기 전용 확인은 공고 838개·신청 이력 2개·문서 3개다. 이번에는 DB 반영·추가 마감 정리를 하지 않았다.
-- 상세 결과와 실패 사례는 [2~3단계 보고서](reports/scholarship-improvement-20261006-stage23/REPORT.md), 입력/코드 동일성 및 반복 비교는 [comparison.json](reports/scholarship-improvement-20261006-stage23/comparison.json)에 보관했다.
+- 상세 결과와 실패 사례는 [2~3단계 보고서](../../reports/scholarship-improvement-20261006-stage23/REPORT.md), 입력/코드 동일성 및 반복 비교는 [comparison.json](../../reports/scholarship-improvement-20261006-stage23/comparison.json)에 보관했다.
 
 ### 다음 구현 순서: 2~3단계 완료 기준 보완 후 4단계
 
@@ -294,7 +294,7 @@
 - 저장된 문항·지침·선택지 근거의 문자 범위 179개를 대조해 불일치 0건을 확인했다. 문주 사진·등록금 실 납부액·본인 계좌, 논산 보통예금 계좌 지침은 세 회차 모두 연결됐다. 지침 제목 포함 여부는 달랐지만 본문은 유지됐다.
 - 원문 2종의 명칭·명시 역할에 대한 결과이며 타입·제약·적용 조건 전체 정확도나 전체 99%의 근거는 아니다. 같은 두 공고의 날짜는 0/2·1/2·0/2, 명시 시각 0/1, 검토 사실 0/2다. 다음 사실·마감 보완과 독립 검수/확대 평가가 필요하다.
 - 전체 **381개 회귀 테스트**, Python 컴파일 검사 통과. 최초 기준·정답·이전 실행은 보존했다. 다운로드/OCR은 반복하지 않았고 이번 결과를 DB에 반영하지 않았다.
-- 상세 결과와 진단 실행·측정 제한은 [추가 보완 보고서](reports/scholarship-improvement-20261006-stage23-blocks/REPORT.md), 반복 비교와 원문 근거 대조는 [comparison.json](reports/scholarship-improvement-20261006-stage23-blocks/comparison.json)에 기록했다.
+- 상세 결과와 진단 실행·측정 제한은 [추가 보완 보고서](../../reports/scholarship-improvement-20261006-stage23-blocks/REPORT.md), 반복 비교와 원문 근거 대조는 [comparison.json](../../reports/scholarship-improvement-20261006-stage23-blocks/comparison.json)에 기록했다.
 
 ### 다음 실행 단위
 
@@ -311,7 +311,7 @@
 - 표본은 사진 1개·서명 5개·선택형 9개·텍스트 30개, 조건부 입력란 2개·동의 구역 6개다. **두 실제 양식에는 긍정적인 필수/길이 제약이 없어 해당 기능은 테스트로만 검증했다.** 지침도 선택한 5개를 검증한 것이며 전체 의미 검수나 전체 99%가 아니다. 독립적인 사람의 2차 검수는 남아 있다.
 - 전체 **411개 테스트**, Python 컴파일, 출력 폴더 정리를 끈 프런트엔드 TypeScript/압축 빌드가 통과했다. 브라우저 실제 동선과 Windows 기본 출력 정리 문제는 미완료다. DB 반영·추가 삭제·운영 배포는 하지 않았다.
 - 이번 두 공고의 마감은 3회 모두 **0/2**, 명시 시각 **0/1**, 검토 사실 **0/2**다. 일정·자격 보완을 양식 성공 지표로 대체하지 않는다.
-- 상세 변경·진단·측정 한계는 [타입·조건·제약 보고서](reports/scholarship-improvement-20261006-form-semantics/REPORT.md), [별도 정답](reports/scholarship-improvement-20261006-form-semantics/gold.json), [반복 비교](reports/scholarship-improvement-20261006-form-semantics/comparison.json)에 보관했다.
+- 상세 변경·진단·측정 한계는 [타입·조건·제약 보고서](../../reports/scholarship-improvement-20261006-form-semantics/REPORT.md), [별도 정답](../../reports/scholarship-improvement-20261006-form-semantics/gold.json), [반복 비교](../../reports/scholarship-improvement-20261006-form-semantics/comparison.json)에 보관했다.
 
 ### 다음 실행 단위 갱신
 
@@ -329,7 +329,7 @@
 - 직접 대조한 우정장학의 두 500자 이상 규칙과 우양 자기소개서 전체 3장 이내 규칙은 **문구의 값 3/3 복원**이었다. 인포21 실제 입력 폼, 필수 조건 전체, ‘추진계획 3가지’ 내용 요건, 공유 분량/서식의 자동 적용과 독립 검수는 남아 있다. 문항 전체 정확도와 구별한다.
 - 문주·논산은 첫 회차 새 파서/OCR+실제 모델, 다음 두 회차는 그 파싱 결과+실제 모델로 실행했다. **3회 모두 검토 대상 45/45·양식 2/2·추가 문항/충돌 0**, 코드/실제 입력/프롬프트 해시와 ID 동일, 근거 243개 불일치 0이다. 처리 시간은 **60.38/43.70/41.87초**다. 마감/자격 지표는 개선되지 않아 4단계에 남긴다.
 - 전체 **427개 테스트**와 Python 컴파일 검사가 통과했다. 평가에서도 저장 원본 체크섬과 정확한 텍스트 대조로 근거를 연결한다. 원문·최초 정답·이전 실행을 보존하고 DB 반영·추가 삭제·배포는 하지 않았다.
-- 자세한 지표와 제한은 [파서 보완 보고서](reports/scholarship-improvement-20261006-parser-completion-final/REPORT.md), [8개 원문 처리 결과](reports/scholarship-improvement-20261006-parser-completion-final/metrics.json), [모델 반복 비교](reports/scholarship-improvement-20261006-parser-completion-final/comparison.json)에 기록했다.
+- 자세한 지표와 제한은 [파서 보완 보고서](../../reports/scholarship-improvement-20261006-parser-completion-final/REPORT.md), [8개 원문 처리 결과](../../reports/scholarship-improvement-20261006-parser-completion-final/metrics.json), [모델 반복 비교](../../reports/scholarship-improvement-20261006-parser-completion-final/comparison.json)에 기록했다.
 
 ### 다음 실행 단위 갱신: 제약의 범위와 입력란 구분
 
@@ -347,7 +347,7 @@
 - 기존 문주·논산은 **3회 모두 속성 포함 45/45·검수 양식 2/2·추가 문항/속성 충돌 0**이다. 최종 코드·원문 청크·프롬프트 지문이 같고 전체 근거 **458개 대조에서 불일치 0**이었다. 우양 전체 시간은 **45.85/65.04/46.47초**, 기존 두 양식은 **45.98/43.94/54.41초**다. 이번 최종 반복은 동일 파싱 결과를 재사용했고 다운로드/OCR 반복은 하지 않았다.
 - 전체 **442개 테스트**, Python 컴파일·관리자 JavaScript·TypeScript/압축 빌드 통과. 기존 출력 정리를 생략하는 빌드 제한과 브라우저 실제 동선 검증은 남아 있다. 운영 DB 반영·추가 삭제·배포는 하지 않았다.
 - 우양 전체 항목 수는 **38/41/38**로 변동하고 자격·제출서류·동의 위치·문항 누락 오류가 남아 있어 작성 가능으로 전환하지 않았다. 기존 두 공고의 마감 0/2·시각 0/1·검토 사실 0/2도 개선되지 않았다. 원문 범위 검증과 전체 의미 정확도/99% 달성을 구분한다.
-- 초기 오류/추가 문항/평가 도구 진단을 보존하고 최종 코드로 다시 실행했다. 상세 결과는 [공유 규칙 보고서](reports/scholarship-improvement-20261006-form-structure-verified/REPORT.md), [우양 반복 비교](reports/scholarship-improvement-20261006-form-structure-verified/comparison.json), [기존 양식 회귀 비교](reports/scholarship-improvement-20261006-form-structure-verified/regression-comparison.json)에 기록했다.
+- 초기 오류/추가 문항/평가 도구 진단을 보존하고 최종 코드로 다시 실행했다. 상세 결과는 [공유 규칙 보고서](../../reports/scholarship-improvement-20261006-form-structure-verified/REPORT.md), [우양 반복 비교](../../reports/scholarship-improvement-20261006-form-structure-verified/comparison.json), [기존 양식 회귀 비교](../../reports/scholarship-improvement-20261006-form-structure-verified/regression-comparison.json)에 기록했다.
 
 ### 다음 실행 단위 갱신: 전체 양식의 누락과 작성 정보
 
@@ -366,7 +366,7 @@
 - 전체 **452개 테스트**, 보고 도구 관련 16개, Python 컴파일·TypeScript/Vite 빌드 통과. 빌드는 Windows 읽기 권한 제한 후 승인하여 재실행했고 `--emptyOutDir false`를 사용했다. 실제 브라우저 동선 검증은 남아 있다.
 - 우양 전체 추출 수는 **41/35/30개**로 변동했다. 하단 반복 표의 빈 이름/관계/서명 셀 누락과 행 제목의 서명 오해석을 검토로 남기고, 검토 지문/오류 목록만 바꿔 작성 승인할 수 없도록 했다. 세 동의/세부 질문 성공을 전체 신청서 완료로 취급하지 않았고 실제 공고를 작성 가능으로 전환하지 않았다.
 - 마감·명시 시각·복합 사실 지표는 개선되지 않아 일정/자격 단계에 남긴다. 최초 원본·기준·이전 실행은 보존했고 baseline 불변성과 DB 미기록을 확인했다. 운영 DB 반영·추가 삭제·배포는 하지 않았다.
-- 상세 결과와 평가 도구 메타데이터 정정 기록은 [동의·세부 질문 보고서](reports/scholarship-improvement-20261006-consent-details-verified/REPORT.md), [집계](reports/scholarship-improvement-20261006-consent-details-verified/summary.json), [우양 반복 비교](reports/scholarship-improvement-20261006-consent-details-verified/comparison.json), [기존 양식 비교](reports/scholarship-improvement-20261006-consent-details-verified/regression-comparison.json)에 기록했다.
+- 상세 결과와 평가 도구 메타데이터 정정 기록은 [동의·세부 질문 보고서](../../reports/scholarship-improvement-20261006-consent-details-verified/REPORT.md), [집계](../../reports/scholarship-improvement-20261006-consent-details-verified/summary.json), [우양 반복 비교](../../reports/scholarship-improvement-20261006-consent-details-verified/comparison.json), [기존 양식 비교](../../reports/scholarship-improvement-20261006-consent-details-verified/regression-comparison.json)에 기록했다.
 
 ### 다음 실행 단위 갱신: 빈 셀·반복 행과 전체 양식 기준
 
@@ -384,7 +384,7 @@
 - 우양 모델 처리 시간은 **67.06/66.95/86.67초**, 기존 두 양식은 **45.76/46.16/45.87초**다. 우양 마지막 회차에서 시간 초과 1회 후 재시도했다. 전체 **468개 테스트**, 보고 도구 관련 16개, Python 컴파일·TypeScript/Vite 빌드가 통과했다. 빌드는 승인 후 `--emptyOutDir false`로 실행했다. 신규 대화 검증은 워크플로 fixture이며 실제 브라우저 검증은 남아 있다.
 - 기존 평가 도구는 복원된 11개 열 제목 근거를 설명에서 생성한 항목으로 표시했다. 정답 17개 설명 위치를 바꾸지 않고 직접 대조하여 해당 위치의 입력란은 0개임을 확인하고, 표시된 11개 모두 별도 원본 셀 근거/새 고정 정답을 통과했는지 검증했다. 기존 도구 점수·실패 집계·정답은 보존했다. 최종 판정은 `summary-final.json`에 기록한다.
 - 우양 전체 항목 수는 **49/49/38개**로 변동한다. 전체 양식 완료나 전체 정확도 99%의 근거가 아니며 원본 참조·자격 사실·서류·HWP/OCR 검토도 남아 작성 가능으로 전환하지 않았다. 마감/시각/사실 지표는 개선하지 않았다. 최초 기준 자료 불변성과 운영 DB 미기록을 확인했고 추가 삭제·배포는 하지 않았다.
-- 상세 결과는 [빈 셀·반복 행 보고서](reports/scholarship-improvement-20261006-native-grid-verified/REPORT.md), [최종 집계](reports/scholarship-improvement-20261006-native-grid-verified/summary-final.json), [최종 우양 비교](reports/scholarship-improvement-20261006-native-grid-verified/final-comparison.json), [기존 양식 비교](reports/scholarship-improvement-20261006-native-grid-verified/final-regression-comparison.json)에 기록했다.
+- 상세 결과는 [빈 셀·반복 행 보고서](../../reports/scholarship-improvement-20261006-native-grid-verified/REPORT.md), [최종 집계](../../reports/scholarship-improvement-20261006-native-grid-verified/summary-final.json), [최종 우양 비교](../../reports/scholarship-improvement-20261006-native-grid-verified/final-comparison.json), [기존 양식 비교](../../reports/scholarship-improvement-20261006-native-grid-verified/final-regression-comparison.json)에 기록했다.
 
 ### 다음 실행 단위 갱신: 전체 양식 정답·복합 선택 입력
 
@@ -399,7 +399,7 @@
 - 선택지 괄호를 잘라 금액·등급 빈칸을 손상시키는 오류를 수정했다. 모델과 별개로 native 체크 셀 **9개**를 검사하여 주거 금액/기타 내용과 두 돌봄 대상자의 복수 선택/등급 등 **3개 셀**을 미해결로 기록한다. 원문 전체 문단의 체크섬·위치·문자 범위, 선택지, 복수 선택 지침을 확인한다. 개인정보 동의 전체를 감싼 괄호는 값 입력란으로 오판하지 않는다.
 - 미해결 상태를 `form_coverage.native_control_audit`에 보존하고 작성 승인에 연결했다. 일반 오류 목록·검토 지문·미해결 요약 개수만 바꿔도 셀의 검토 기록이 있으면 승인되지 않는다. 원문 선택 뒤 값이나 복수 선택을 실제로 수집하는 기능은 다음 실행 단위에 남긴다.
 - 저장된 실제 모델 응답 3개를 v14로 **오프라인 재생**했다. 입력/프롬프트 지문·항목 ID·49/49/38개 수가 유지되고 하단 **11개·동의 3개·자기소개서 4문항·세부 요청 13개**를 확인했다. 바이너리 셀 근거 33개·새 선택 셀/지침 근거 48개에서 불일치 0이다. v14 새 실제 모델 반복, 누락 항목 전체 복원, 전체 양식 정확도 99%를 뜻하지 않는다.
-- 전체 **479개 테스트**, Python 컴파일이 통과했다. 프런트엔드 변경·새 모델 호출·운영 DB 수정/삭제·배포는 없다. 세부 측정·도구 해석·재생 한계는 [전체 원문 목록화 보고서](reports/scholarship-improvement-20261006-whole-form-inventory/REPORT.md), [원문 목록](reports/scholarship-improvement-20261006-whole-form-inventory/source-inventory.json), [누락 집계](reports/scholarship-improvement-20261006-whole-form-inventory/summary.json), [수정 후 재생](reports/scholarship-improvement-20261006-whole-form-inventory/replay-summary.json)에 기록했다.
+- 전체 **479개 테스트**, Python 컴파일이 통과했다. 프런트엔드 변경·새 모델 호출·운영 DB 수정/삭제·배포는 없다. 세부 측정·도구 해석·재생 한계는 [전체 원문 목록화 보고서](../../reports/scholarship-improvement-20261006-whole-form-inventory/REPORT.md), [원문 목록](../../reports/scholarship-improvement-20261006-whole-form-inventory/source-inventory.json), [누락 집계](../../reports/scholarship-improvement-20261006-whole-form-inventory/summary.json), [수정 후 재생](../../reports/scholarship-improvement-20261006-whole-form-inventory/replay-summary.json)에 기록했다.
 
 ### 다음 실행 단위 갱신: 선택 뒤 값·복수 선택의 실제 정보 수집
 
@@ -415,7 +415,7 @@
 - 원본 기록에서 고정한 별도 정답으로 기존 실제 모델 응답 **3개를 오프라인 재생**했다. 3회 모두 **선택 셀 3/3·해당 선택 검사 미해결 0**, 원본 HWP 텍스트 기록 **39개·하단 바이너리 셀 33개 대조 불일치 0**이다. 기존 동의 3개·자기소개서 4문항·세부 요청 13개를 유지했다. 새 실제 모델 호출/다운로드/OCR 반복 또는 실제 신청자의 답변 검증은 아니다.
 - 두 돌봄 항목 추가로 전체 수가 **51/51/40개**가 됐다. 앞부분 누락·전체 세부 값·반복 행·날짜·원본 참조는 미완료이며, native 선택 검사 0을 전체 양식 완료로 취급하거나 실제 공고를 작성 가능으로 전환하지 않았다.
 - 전체 **496개 테스트**, Python 컴파일·TypeScript/Vite 빌드 통과. API에서 수집→확인→생성→검토→TXT 내보내기 및 선택 변경 후 비선택 값 제거를 검증했다. 긴 테스트가 요청 제한에 걸려 시나리오를 분리했으며 운영 제한을 바꾸지 않았다. 빌드는 Windows 읽기 제한 후 승인받아 `--emptyOutDir false`로 실행했다. 브라우저 동선·운영 DB 반영/삭제·배포는 하지 않았다.
-- 상세 결과는 [선택 뒤 값·복수 선택 보고서](reports/scholarship-improvement-20261006-choice-values-verified/REPORT.md), [원문 정답](reports/scholarship-improvement-20261006-choice-values-verified/gold.json), [재생 집계](reports/scholarship-improvement-20261006-choice-values-verified/summary.json)에 기록했다. 이전 원문 목록·정답·실제 응답은 유지한다.
+- 상세 결과는 [선택 뒤 값·복수 선택 보고서](../../reports/scholarship-improvement-20261006-choice-values-verified/REPORT.md), [원문 정답](../../reports/scholarship-improvement-20261006-choice-values-verified/gold.json), [재생 집계](../../reports/scholarship-improvement-20261006-choice-values-verified/summary.json)에 기록했다. 이전 원문 목록·정답·실제 응답은 유지한다.
 
 ### 다음 실행 단위 갱신: 수혜 내역·학적·가족의 세부 값
 
@@ -432,7 +432,7 @@
 - 고정 원본 정답과 기존 실제 모델 응답 **3개 오프라인 재생**에서 세 회차 모두 **학적 5/5·조건부 수혜 3/3·주 보호자 4/4**를 확인했다. 원본 텍스트 **45개**, 바이너리 셀 **45개(주 보호자 12개 + 기존 하단 33개)** 대조 불일치 0이다. 기존 개인정보 동의 3개·자기소개서 4문항·세부 요청 13개와 선택 뒤 값 구조를 유지했다. 새 모델 호출/다운로드/OCR 반복 및 현재 공고 최신성 검증은 아니다.
 - 전체 수는 **50/50/44개**다. 조건부 내역을 슬롯으로 묶어 1·2회차 수가 줄고 3회차의 학적/주 보호자 누락을 복원했으며, 총 개수를 원자 입력 수나 정확도 분모로 사용하지 않는다. 남은 회차별 누락 위치는 동거 가족·형제자매·기타 가족·직접 돌봄 내용·수급자 표시·외부 장학 경험의 **6곳**이다.
 - 전체 **510개 테스트**, Python 컴파일·TypeScript/Vite 빌드 통과. API에서 세부 값 누락 시 차단, 수집→확인→생성→검토→TXT 내보내기 및 수정 후 무효화를 검증했다. 실제 브라우저 검증·운영 DB 반영/추가 삭제·배포는 하지 않았다. 전체 양식/원본 참조 검토가 남아 실제 공고를 작성 가능으로 전환하지 않았다.
-- 상세 결과는 [수혜·학적·주 보호자 보고서](reports/scholarship-improvement-20261008-profile-inputs-verified/REPORT.md), [원본 정답](reports/scholarship-improvement-20261008-profile-inputs-verified/gold.json), [재생 집계](reports/scholarship-improvement-20261008-profile-inputs-verified/summary.json)에 기록했다.
+- 상세 결과는 [수혜·학적·주 보호자 보고서](../../reports/scholarship-improvement-20261008-profile-inputs-verified/REPORT.md), [원본 정답](../../reports/scholarship-improvement-20261008-profile-inputs-verified/gold.json), [재생 집계](../../reports/scholarship-improvement-20261008-profile-inputs-verified/summary.json)에 기록했다.
 
 ### 다음 실행 단위 갱신: 동거 가족·형제자매·소득과 남은 6개 위치
 
@@ -446,7 +446,7 @@
 - 본인 포함 동거가족의 월평균 수입은 원본 세후·만원을 유지하고 정부지원·근로수입·후원금은 각각 원 단위로 수집한다. 자동 환산·합산·미응답의 0 처리를 하지 않는다. 세부 값 누락 시 확인/생성을 차단하고 `native_family_audit` 개별 검토 기록을 승인 검사에 연결했다.
 - 고정 원본 정답과 기존 실제 모델 응답 3건의 오프라인 재생에서 매회 가족/소득 **5구역**을 복원했다. 원본 텍스트 **33건**, 기존 바이너리 입력 셀 **45건** 대조 불일치 0이며 자기소개서 4문항·세부 요청 13개를 유지했다. 전체 수는 **50/50/47개**로, 제목 근거의 남은 회차별 차이는 직접 돌봄 내용(794)·수급자 표시(806)·외부 장학 경험(830)의 **3곳**이다. 항목 수를 전체 정확도 분모로 사용하지 않는다.
 - 전체 **521개 테스트**, Python 컴파일·TypeScript/Vite 빌드 통과. API에서 수입 수집→확인→초안→검토→TXT 내보내기 및 기타 가족 조건 변경 후 재수집을 검증했다. 새 모델 호출/다운로드/OCR 반복·공고 최신성·브라우저 동선·운영 DB 반영/삭제·배포는 이번 검증 범위에 없다. 전체 양식과 원본 참조 검토가 남아 실제 공고를 작성 가능으로 전환하지 않았다.
-- 상세 결과는 [가족·수입 보고서](reports/scholarship-improvement-20261008-family-inputs-verified/REPORT.md), [원본 정답](reports/scholarship-improvement-20261008-family-inputs-verified/gold.json), [재생 집계](reports/scholarship-improvement-20261008-family-inputs-verified/summary.json)에 기록했다.
+- 상세 결과는 [가족·수입 보고서](../../reports/scholarship-improvement-20261008-family-inputs-verified/REPORT.md), [원본 정답](../../reports/scholarship-improvement-20261008-family-inputs-verified/gold.json), [재생 집계](../../reports/scholarship-improvement-20261008-family-inputs-verified/summary.json)에 기록했다.
 
 ### 다음 실행 단위 갱신: 돌봄 문항·수급자 조건과 남은 3개 위치
 
@@ -460,7 +460,7 @@
 - 둘 다 해당하지 않는 표시 응답이면 원본 `①에 해당하지 않을 경우 작성`에 따라 학자금 지원 구간을 수집하고 `2구간 이내` 상한을 검사한다. 선택 변경 시 이전 분기의 값·확인·초안·검토를 제거하고 비활성 값 편집/이전 초안 내보내기를 차단한다. `native_care_support_audit` 개별 검토 기록과 파일 간 분기/상한 충돌을 작성 승인에 연결한다.
 - 고정 원본 정답과 기존 실제 응답 3건의 오프라인 재생에서 직접 돌봄·지원 조건 **3행/2묶음**을 매회 복원했다. 원본 텍스트 **21건**, 기존 바이너리 셀 **45건** 대조 불일치 0이며 자기소개서 4문항·세부 요청 13개를 유지했다. 전체 수는 **49/49/48개**이고 회차별 제목 위치 차이는 외부 장학 경험(830) **1곳**이다. 전체 원자 입력 정확도나 전체 양식 완료 지표는 아니다.
 - 전체 **536개 테스트**와 Python 컴파일 통과. 신규 15개 테스트로 분기 수집·조건 변경·증빙 응답·구간 상한·API 내보내기/차단 및 병합 충돌을 검증했다. 프런트엔드 변경·실제 브라우저·새 모델 호출/다운로드/OCR·최신성·운영 DB 반영/삭제·배포는 이번 범위 밖이다. 원본 참조·전체 양식과 사실/서류 검토가 남아 실제 공고를 작성 가능으로 전환하지 않았다.
-- 상세 결과는 [돌봄·지원 조건 보고서](reports/scholarship-improvement-20261008-care-support-verified/REPORT.md), [원본 정답](reports/scholarship-improvement-20261008-care-support-verified/gold.json), [재생 집계](reports/scholarship-improvement-20261008-care-support-verified/summary.json)에 기록했다.
+- 상세 결과는 [돌봄·지원 조건 보고서](../../reports/scholarship-improvement-20261008-care-support-verified/REPORT.md), [원본 정답](../../reports/scholarship-improvement-20261008-care-support-verified/gold.json), [재생 집계](../../reports/scholarship-improvement-20261008-care-support-verified/summary.json)에 기록했다.
 
 ### 다음 실행 단위 갱신: 외부 장학 반복 내역·날짜·원본 참조
 
@@ -475,7 +475,7 @@
 - 원본 네 행 **28개 셀(빈 셀 20개·연도 4개·날짜 객체 셀 4개)**을 검증했다. 날짜 객체의 시각 배치/원본 자동 기입은 미완료이며 반복 표 서식 경고를 생성하여 사용자 원본 서식 확인 없이 검토/내보내기를 완료하지 못하게 했다. 새 `native_external_history_audit`와 반복 열 병합 충돌도 승인에 연결한다.
 - 고정 정답과 기존 실제 응답 3건의 오프라인 재생에서 **49/49/49개**, 제목 근거 위치 집합 일치를 확인했다. 원본 텍스트 **60건**, 셀 근거 **129건(이번 28×3 + 기존 15×3)** 대조 불일치 0이며 자기소개서 4문항·세부 요청 13개를 유지했다. 전체 원자 정확도/양식 완료 지표가 아니다.
 - 전체 **559개 테스트**와 Python 컴파일 통과. 신규 23개 테스트로 추가 행·날짜/단위·조건·개수 수정·API 원본 서식 확인/내보내기 및 승인/병합 우회를 검증했다. 프런트엔드 변경·브라우저 검증·새 모델/다운로드/OCR·최신성·운영 DB 반영/삭제·배포는 이번 범위 밖이다. 실제 공고를 작성 가능으로 전환하지 않았다.
-- 상세 결과는 [외부 장학 반복 내역 보고서](reports/scholarship-improvement-20261008-external-history-verified/REPORT.md), [원본 정답](reports/scholarship-improvement-20261008-external-history-verified/gold.json), [재생 집계](reports/scholarship-improvement-20261008-external-history-verified/summary.json)에 기록했다.
+- 상세 결과는 [외부 장학 반복 내역 보고서](../../reports/scholarship-improvement-20261008-external-history-verified/REPORT.md), [원본 정답](../../reports/scholarship-improvement-20261008-external-history-verified/gold.json), [재생 집계](../../reports/scholarship-improvement-20261008-external-history-verified/summary.json)에 기록했다.
 
 ### 다음 실행 단위 갱신: 원본 참조·입력 목적지 전체 정답
 
@@ -490,7 +490,7 @@
 - 원본 고정 정답과 저장된 실제 응답 3건의 오프라인 재생에서 참조 텍스트 **42건** 대조 불일치 0이다. 이전 외부 내역 텍스트 60건·셀 근거 129건과 자기소개서 4문항/세부 요청 13개를 유지했다. 입력 검사 미해결 0과 참조 검사 미해결 1을 분리했다. 과거 결과는 보존하고 이번 회귀 결과를 별도 디렉터리에 저장했다.
 - **49/49/49개** 항목의 구현 연결을 목록화했다. 셀 15·선택 뒤 값 6·세부 값 6·동의 표시 3·반복 구조 1·목적지 추가 검수 18개다. 이는 독립 원자 정답/정확도 분모가 아니며 18개를 누락 수로 취급하지 않는다. 기존 자기소개서도 내용 질문과 실제 목적지 검수를 구분한다.
 - 전체 **568개 테스트**와 Python 컴파일 통과. 신규 9개로 후보/사람/OCR/표 손상/승인 우회를 검증했다. 프런트엔드·브라우저·새 모델/다운로드/OCR·최신성·운영 DB 반영/삭제·배포는 이번 범위 밖이다. 참조 대상 확정·전체 원자 정답·독립 시각 검토는 미완료다.
-- 상세 결과는 [원본 참조 보고서](reports/scholarship-improvement-20261010-reference-audit-verified/REPORT.md), [원본 정답](reports/scholarship-improvement-20261010-reference-audit-verified/gold.json), [재생 집계](reports/scholarship-improvement-20261010-reference-audit-verified/summary.json), [목적지 목록](reports/scholarship-improvement-20261010-reference-audit-verified/r1-destination-inventory.json)에 기록했다.
+- 상세 결과는 [원본 참조 보고서](../../reports/scholarship-improvement-20261010-reference-audit-verified/REPORT.md), [원본 정답](../../reports/scholarship-improvement-20261010-reference-audit-verified/gold.json), [재생 집계](../../reports/scholarship-improvement-20261010-reference-audit-verified/summary.json), [목적지 목록](../../reports/scholarship-improvement-20261010-reference-audit-verified/r1-destination-inventory.json)에 기록했다.
 
 ### 다음 실행 단위 갱신: 기본 인적·학적 목적지와 중복 검수
 
@@ -505,7 +505,7 @@
 - 고정 원본 정답과 기존 실제 응답 3건의 오프라인 재생에서 원본 텍스트 **27건**, 셀 근거 **153건(이번 8 + 기존 15 + 외부 반복 표 28, 각 3회)** 대조 불일치 0이다. 자기소개서 4문항·세부 요청 13개를 유지했다. 새 기본 항목 ID와 회차별 제목 위치 집합이 같고 미해결 참조 1개는 남긴다.
 - 학년 중복 제거로 전체 수가 **48/48/48개**가 됐다. 목적지 추가 검수 분류는 18개에서 **9개(주민등록번호 1·성적 2·돌봄대상자 1·독립 서명 1·자기소개서 4)**로 줄었다. 구현 연결 분류이며 누락 수나 전체 원자 정답/정확도 분모가 아니다.
 - 전체 **585개 테스트**와 Python 컴파일 통과. 신규 17개로 원본 셀/중복/역할·페이지 분리·API 수집/확인/내보내기 및 수정 후 차단을 검증했다. 프런트엔드·브라우저·새 모델/다운로드/OCR·최신성·운영 DB 반영/삭제·배포는 이번 범위 밖이다. 실제 공고를 작성 가능으로 전환하지 않았고 원본 참조·전체 원자 정답·독립 시각 검토는 남는다.
-- 상세 결과는 [기본 인적·학적 보고서](reports/scholarship-improvement-20261010-basic-inputs-verified/REPORT.md), [원본 정답](reports/scholarship-improvement-20261010-basic-inputs-verified/gold.json), [재생 집계](reports/scholarship-improvement-20261010-basic-inputs-verified/summary.json), [목적지 목록](reports/scholarship-improvement-20261010-basic-inputs-verified/r1-destination-inventory.json)에 기록했다.
+- 상세 결과는 [기본 인적·학적 보고서](../../reports/scholarship-improvement-20261010-basic-inputs-verified/REPORT.md), [원본 정답](../../reports/scholarship-improvement-20261010-basic-inputs-verified/gold.json), [재생 집계](../../reports/scholarship-improvement-20261010-basic-inputs-verified/summary.json), [목적지 목록](../../reports/scholarship-improvement-20261010-basic-inputs-verified/r1-destination-inventory.json)에 기록했다.
 
 ### 다음 실행 단위 갱신: 성적·돌봄대상자 세부 목적지
 
@@ -520,7 +520,7 @@
 - 누락/잘못된 숫자/원본 외 만점/만점 초과를 차단하고 수정 시 재확인·초안/검토/내보내기 무효화를 적용했다. 새 `native_grade_care_audit`의 개별 미해결 기록을 작성 승인에 연결하고 중복 문서의 만점·기준 키·입력 목적지 차이를 병합 충돌로 유지했다.
 - 고정 원본 정답과 저장된 실제 응답 3건의 오프라인 재생에서 텍스트 **60건**, 바이너리 셀 근거 **177건(회당 이번 8 + 기본 8 + 이전 15 + 외부 반복 28)** 대조 불일치 0이다. 두 사람 행 분리로 항목 수는 **49/49/49개**이며 자기소개서 4문항·세부 요청 13개와 미해결 참조 1개를 유지한다.
 - 추가 목적지 검수 분류는 9개에서 **6개(주민등록번호 1·독립 서명 1·자기소개서 4)**로 줄었다. 구현 분류이며 전체 원자 정답/정확도 분모나 누락 수가 아니다. 새 모델 호출·다운로드·최신성 검증·운영 DB 반영/삭제·배포는 수행하지 않았다. 전체 양식 완료/독립 시각 검토와 원본 자동 기입은 미완료이며 실제 공고를 작성 가능으로 전환하지 않았다.
-- 상세 결과는 [성적·돌봄대상자 보고서](reports/scholarship-improvement-20261010-grade-care-verified/REPORT.md), [원본 정답](reports/scholarship-improvement-20261010-grade-care-verified/gold.json), [재생 집계](reports/scholarship-improvement-20261010-grade-care-verified/summary.json)에 기록했다.
+- 상세 결과는 [성적·돌봄대상자 보고서](../../reports/scholarship-improvement-20261010-grade-care-verified/REPORT.md), [원본 정답](../../reports/scholarship-improvement-20261010-grade-care-verified/gold.json), [재생 집계](../../reports/scholarship-improvement-20261010-grade-care-verified/summary.json)에 기록했다.
 - 전체 **610개 테스트**와 Python 컴파일 통과. 신규 25개로 원본 손상/숫자·만점/사람 분리/수정/승인·병합/API 확인·내보내기를 검증했다. 프런트엔드 변경이 없어 빌드를 다시 실행하지 않았으며 브라우저 실측은 남는다.
 
 ### 다음 실행 단위 갱신: 주민등록번호·서명/날짜·자기소개서 목적지
@@ -536,7 +536,7 @@
 - 새 `native_final_destination_audit` 개별 기록으로 작성 승인 우회를 막는다. 직접 작성 항목의 값 입력을 API/내부 사실 입력 경로에서 차단하고 원본 확인 전에는 최종 검토·내보내기를 완료할 수 없다. 실제 서명 완료/임의 메시지 개인정보 전면 차단을 구현한 것으로 취급하지 않는다. 중복 문서의 정책·안내·문단/셀 목적지 차이도 병합 충돌로 남긴다.
 - 원본 고정 정답과 저장된 실제 응답 3건 재생에서 텍스트 **48건**, 셀 근거 **192건(이번 5 + 이전 59, 각 3회)** 대조 불일치 0이다. 원본 날짜 항목 복원으로 **50/50/50개**이며 자기소개서 4문항·세부 요청 13개·미해결 참조 1개를 유지한다. 제목만 있는 추가 목적지 검수 분류 6개를 연결했지만 전체 원자 정답/정확도 분모가 완성됐다는 뜻은 아니다.
 - 전체 **636개 테스트**, Python 컴파일·프런트엔드 프로덕션 빌드 통과. 신규 26개로 원본 손상/관계 추정/직접 작성 정책·병합/승인/API/TXT·DOCX/수정 무효화를 검증했다. 브라우저 실측·새 모델 호출/다운로드·운영 DB 반영/삭제·배포는 수행하지 않았다. 전체 양식 완료로 전환하거나 실제 공고 작성을 승인하지 않았다.
-- 상세 결과는 [최종 목적지 보고서](reports/scholarship-improvement-20261010-final-destinations-verified/REPORT.md), [원본 정답](reports/scholarship-improvement-20261010-final-destinations-verified/gold.json), [재생 집계](reports/scholarship-improvement-20261010-final-destinations-verified/summary.json)에 기록했다.
+- 상세 결과는 [최종 목적지 보고서](../../reports/scholarship-improvement-20261010-final-destinations-verified/REPORT.md), [원본 정답](../../reports/scholarship-improvement-20261010-final-destinations-verified/gold.json), [재생 집계](../../reports/scholarship-improvement-20261010-final-destinations-verified/summary.json)에 기록했다.
 
 ### 다음 실행 단위 갱신: 전체 원자 정답·독립 시각 검수
 
@@ -551,7 +551,7 @@
 - 셀 메타데이터에 없는 목록 기록 13/407/1103, 원본 속성만으로 기하를 확정하지 못한 7개 기록, 목적지 미연결 빈 셀 후보 8개와 표 외 컨트롤 19개를 검수 목록으로 분리했다. 목록/빈 셀/객체를 모두 누락 문항으로 해석하지 않는다. 주소 등 기존 목적지 바이트 대조가 모든 헤더 속성·시각 배치 확인을 뜻하지 않는다.
 - 원본 내장 첫 페이지 미리보기와 내부 재단 로고를 직접 확인했다. 첨부 표시 후보 6개·기타 빈 셀 2개·예시 표시를 구분하고 사용자 제출 완료를 추정하지 않는다. 별도 사람의 독립 시각 검토/전체 HWP 렌더링은 미완료다. 뒤쪽 참조·날짜 객체·두 날짜/서명 배치·대상자 미해당 행은 검토로 유지한다.
 - 저장된 실제 응답 3건 재생에서 전체 원문 **717건**, 셀 레코드 지문 **645건**, 실제 입력 목적지 근거 **192건** 대조 불일치 0이다. 원본 날짜 추가로 **51/51/51개**이며 자기소개서 4문항·세부 요청 13개와 미해결 참조 1개를 유지한다. 이 수치를 전체 원자 정확도 분모/완료 인증으로 사용하지 않는다.
-- 새 모델/다운로드·운영 DB 변경/삭제·배포는 수행하지 않았고 실제 공고의 작성을 승인하지 않았다. 전체 의미별 원자 정답·독립 시각 검토·원본 자동 기입은 미완료다. 결과는 [독립 원본 기록 보고서](reports/scholarship-improvement-20261010-source-records-verified/REPORT.md), [원본 기록](reports/scholarship-improvement-20261010-source-records-verified/source-record-gold.json), [부분 시각 검수](reports/scholarship-improvement-20261010-source-records-verified/first-page-review.json), [집계](reports/scholarship-improvement-20261010-source-records-verified/summary.json)에 기록했다.
+- 새 모델/다운로드·운영 DB 변경/삭제·배포는 수행하지 않았고 실제 공고의 작성을 승인하지 않았다. 전체 의미별 원자 정답·독립 시각 검토·원본 자동 기입은 미완료다. 결과는 [독립 원본 기록 보고서](../../reports/scholarship-improvement-20261010-source-records-verified/REPORT.md), [원본 기록](../../reports/scholarship-improvement-20261010-source-records-verified/source-record-gold.json), [부분 시각 검수](../../reports/scholarship-improvement-20261010-source-records-verified/first-page-review.json), [집계](../../reports/scholarship-improvement-20261010-source-records-verified/summary.json)에 기록했다.
 - 전체 **662개 테스트**와 Python 컴파일 통과. 신규 26개로 독립 기록/계층/제어 코드/손상·한도·암호화·잔여 바이트와 동의서 날짜 근거/관계/API 차단/별도 직접 확인·내보내기를 검증했다. 프런트엔드 변경이 없어 빌드를 다시 실행하지 않았으며 브라우저 실측은 남는다.
 
 ### 다음 실행 단위 갱신: 제출 체크리스트·원본 객체 의미 검수
@@ -568,7 +568,7 @@
 - 독립 레코드 목록에서 텍스트 **42개·표시 셀 7개**의 정답을 먼저 고정했다. 저장된 실제 응답 3건 재생에서 문단 근거 **273건**, 전체 목적지 셀 근거 **213건** 대조 불일치 0이다. 항목 수 **58/58/58개**, 자기소개서 4문항·세부 요청 13개·미해결 참조 1개를 유지했다. 전체 원자 정확도나 전체 완료를 의미하지 않는다.
 - 전체 **692개 테스트**, Python 컴파일·프런트엔드 프로덕션 빌드 통과. 신규 30개로 원본 손상/조건부 수집·수정/병합·승인/이력 차단/API/TXT·DOCX를 검증했다. 브라우저 실측·새 모델 호출/다운로드·DB 변경/삭제·실제 공고 작성 승인·배포는 수행하지 않았다.
 - 체크리스트의 성적 작성 문단 232와 소득구간 작성 문단 317은 원문 지침에 보존했으며 별도 입력 값·목적지 검수가 남는다. 기존 본문 답변을 복사하지 않는다. 표시 셀 검증은 비고 셀 315의 미확정 기하나 전체 양식 의미 검증을 대신하지 않는다.
-- 상세 결과는 [제출 체크리스트 보고서](reports/scholarship-improvement-20261010-submission-checklist-verified/REPORT.md), [원본 정답](reports/scholarship-improvement-20261010-submission-checklist-verified/gold.json), [재생 집계](reports/scholarship-improvement-20261010-submission-checklist-verified/summary.json)에 기록했다.
+- 상세 결과는 [제출 체크리스트 보고서](../../reports/scholarship-improvement-20261010-submission-checklist-verified/REPORT.md), [원본 정답](../../reports/scholarship-improvement-20261010-submission-checklist-verified/gold.json), [재생 집계](../../reports/scholarship-improvement-20261010-submission-checklist-verified/summary.json)에 기록했다.
 
 ### 다음 실행 단위 갱신: 비고 작성 값·원본 객체/조건 검수
 
@@ -585,7 +585,7 @@
 - 새 `native_checklist_value_audit`의 개별 미해결 기록을 작성 승인에 연결했다. 수집 항목을 직접 작성/첨부 항목으로 바꿔 우회하는 변조와 중복 문서의 상한/배치 확인 정책 차이를 검출한다.
 - 독립 원본 텍스트 **9개·목록 2개·컨트롤 3개**를 먼저 고정했다. 저장된 실제 응답 3건 재생에서 새 문단 근거 **42건**, 기존 목적지 셀 근거 **213건** 대조 불일치 0이다. 이전 58개 항목의 속성을 유지하고 **60/60/60개**로 확장했다. 자기소개서 4문항·세부 요청 13개·미해결 참조 1개를 유지한다. 전체 원자 정확도/전체 양식 완료를 의미하지 않는다.
 - 전체 **729개 테스트**, Python 컴파일·프런트엔드 프로덕션 빌드 통과. 신규 37개로 원본 손상/값 검증/조건부 수집·기존 답변 분리/승인·병합/API/TXT·DOCX/수정·재선택을 검증했다. 화면에 원본 비고의 배치·만점·단위 확인 안내를 한국어로 표시한다. 브라우저 실측은 남는다. 새 모델/다운로드·운영 DB 변경/삭제·실제 공고 작성 승인·배포는 수행하지 않았다.
-- 상세 결과는 [비고 작성 값 보고서](reports/scholarship-improvement-20261010-checklist-values-verified/REPORT.md), [원본 정답](reports/scholarship-improvement-20261010-checklist-values-verified/gold.json), [재생 집계](reports/scholarship-improvement-20261010-checklist-values-verified/summary.json)에 기록했다.
+- 상세 결과는 [비고 작성 값 보고서](../../reports/scholarship-improvement-20261010-checklist-values-verified/REPORT.md), [원본 정답](../../reports/scholarship-improvement-20261010-checklist-values-verified/gold.json), [재생 집계](../../reports/scholarship-improvement-20261010-checklist-values-verified/summary.json)에 기록했다.
 
 ### 다음 실행 단위 갱신: 컨트롤·참조·조건의 원본 검수
 
@@ -600,7 +600,7 @@
 - 독립 바이트 읽기에 문단 계층·중첩 필드 시작/끝·관찰된 명령을 추가해 **비표 컨트롤 19개·Clickhere 명령 15개**의 검수 문맥을 보존했다. 근접/순서/개수 일치만으로 자동 입력 목적지를 연결하지 않는다. 운영 추출기 v26의 항목/승인과 기존 정답을 변경하지 않았다.
 - 신청자 `위 표시와 같음` 참조 1개는 세 동의 구역 중 단일 대상을 명시하지 않아 검토로 유지했다. **추가 돌봄대상자(해당 시)** 조건을 확인해 다음 구현 대상으로 지정했다. 본문 사람 행과의 관계는 별도 근거 검수 전에는 자동 연결하지 않는다.
 - 전체 **750개 테스트**와 Python 컴파일 통과. 신규 21개로 계층/중첩/경계/인코딩·관찰 프로필/개수 불일치·암호화/본문 누락/한도를 검증했다. 프런트엔드 변경이 없으며 새 모델·운영 DB 변경/삭제·실제 공고 작성 승인·배포는 수행하지 않았다.
-- 결과는 [전체 원본 검수 보고서](reports/scholarship-improvement-20261010-control-context-verified/REPORT.md), [렌더 PDF](reports/scholarship-improvement-20261010-control-context-verified/original-render.pdf), [컨트롤 목록](reports/scholarship-improvement-20261010-control-context-verified/control-context-v2.json), [시각 기록](reports/scholarship-improvement-20261010-control-context-verified/visual-review.json)에 남겼다. 별도 사람의 독립 검수·전체 의미 정답·미확정 기하·원본 자동 기입은 미완료다.
+- 결과는 [전체 원본 검수 보고서](../../reports/scholarship-improvement-20261010-control-context-verified/REPORT.md), [렌더 PDF](../../reports/scholarship-improvement-20261010-control-context-verified/original-render.pdf), [컨트롤 목록](../../reports/scholarship-improvement-20261010-control-context-verified/control-context-v2.json), [시각 기록](../../reports/scholarship-improvement-20261010-control-context-verified/visual-review.json)에 남겼다. 별도 사람의 독립 검수·전체 의미 정답·미확정 기하·원본 자동 기입은 미완료다.
 
 ### 현재 남은 큰 작업 묶음: 6개
 
@@ -628,7 +628,7 @@
 - 조건을 바꾸면 추가 대상자 행의 성명·관계·동의 응답을 삭제하고 초안·검토·내보내기를 무효화한다. 다시 선택하면 처음부터 수집·확인한다. 기존 신청자/대상자의 응답과 같은 확정 조건의 반복 선택은 보존한다. 버전 충돌 검사도 유지한다.
 - 조건은 해당 동의서 행에만 적용한다. 본문 두 번째 대상자와의 자동 연결이나 세 동의 선택의 복사·통합은 하지 않는다. 신청자 ‘위 표시와 같음’ 참조 1건은 계속 검토 대상으로 남긴다.
 - 독립 원문 조건 문단을 먼저 고정하고 저장된 실제 모델 응답 3건을 재생했다. 조건 근거 12건 불일치 0, 60/60/60개 항목 유지, 조건 대상 4개 외 56개 항목 속성 유지. 조건 대상도 조건 메타데이터 외 속성을 유지했다. 새 모델 호출과 운영 DB 쓰기는 없다.
-- 결과: [조건 검증 보고서](reports/scholarship-improvement-20261010-grid-conditions-verified/REPORT.md), [고정 원문](reports/scholarship-improvement-20261010-grid-conditions-verified/gold.json), [재생 집계](reports/scholarship-improvement-20261010-grid-conditions-verified/summary.json). 전체 의미 정답·독립 사람 검수·운영 문서 재파싱은 아직 필요하다.
+- 결과: [조건 검증 보고서](../../reports/scholarship-improvement-20261010-grid-conditions-verified/REPORT.md), [고정 원문](../../reports/scholarship-improvement-20261010-grid-conditions-verified/gold.json), [재생 집계](../../reports/scholarship-improvement-20261010-grid-conditions-verified/summary.json). 전체 의미 정답·독립 사람 검수·운영 문서 재파싱은 아직 필요하다.
 
 ### 다음 실행 단위 갱신: 조건 행 독립 감사·전체 의미 정답
 
@@ -642,7 +642,7 @@
 - `native_grid_condition_audit`를 추가했다. 원문 블록·표 메타데이터에서 조건 행을 읽으며 항목 복원 함수를 호출하지 않는다. 성명·관계·동의·서명의 원문 조건/인물/셀/유형/선택지/응답 초기화 정책과 다른 행으로의 조건 전파를 검사한다.
 - 누락/중복/잘못된 연결이나 OCR·셀·헤더 손상은 원문 검토 대상으로 남기고 작성 승인을 차단한다. 추출 오류와 요약 미해결 수를 지워도 개별 감사 기록에 문제가 있으면 승인할 수 없다.
 - 실제 원문 바이트에서 표 1393의 텍스트·목록 레코드 20개·조건 문단 1466을 먼저 고정했다. 동일 입력/프롬프트의 저장 실제 응답 3건 재생에서 조건부 4개 항목의 감사 불일치 0, 이전 60/60/60개 항목의 속성 유지, 미해결 참조 1건 유지를 확인했다. 새 모델 호출·운영 DB 변경은 없다.
-- 결과: [조건 행 감사 보고서](reports/scholarship-improvement-20261010-grid-audit-verified/REPORT.md), [원문 정답](reports/scholarship-improvement-20261010-grid-audit-verified/gold.json), [재생 집계](reports/scholarship-improvement-20261010-grid-audit-verified/summary.json). 전체 원문 블록 누락·전체 의미 정답·시각 배치 검증을 대체하지 않는다.
+- 결과: [조건 행 감사 보고서](../../reports/scholarship-improvement-20261010-grid-audit-verified/REPORT.md), [원문 정답](../../reports/scholarship-improvement-20261010-grid-audit-verified/gold.json), [재생 집계](../../reports/scholarship-improvement-20261010-grid-audit-verified/summary.json). 전체 원문 블록 누락·전체 의미 정답·시각 배치 검증을 대체하지 않는다.
 
 ### 다음 실행 단위 갱신: 전체 의미 정답·미해결 구조 분류
 
@@ -657,7 +657,7 @@
 - 입력 제목/양식/선택지/문항/세부 요청/지시/예시/서약/동의 설명/직접 작성/조건/참조 등을 구분했다. 이 문단 분류는 전체 원자 입력 정답이나 정확도 분모가 아니다. `complete_atomic_gold=false`, 독립 사람 검수 미완료를 유지한다.
 - 저장된 v28 예측 3건 대조에서 원문 717건, 출처/비입력 오인 검사의 항목 180개, 직접 작성 정책 12개에 문제 0이었다. 새 모델 호출·DB 변경 없이 기존 추출기 v28과 승인 정책을 유지했다.
 - 불확실한 목록 7개, 자기소개서 분량 지시의 차이, 경제 증빙 ‘택1’/‘1가지 이상’, 신청자 참조와 본문/동의서 대상자 관계를 검수 목록에 명시했다. 근거가 불충분한 연결과 자동 해석은 보류한다.
-- 결과: [의미 분류 보고서](reports/scholarship-improvement-20261010-semantic-reference-verified/REPORT.md), [초벌 원문 정답](reports/scholarship-improvement-20261010-semantic-reference-verified/gold.json), [페이지별 검수표](reports/scholarship-improvement-20261010-semantic-reference-verified/REVIEW.md), [미해결 검수 목록](reports/scholarship-improvement-20261010-semantic-reference-verified/review-backlog.json).
+- 결과: [의미 분류 보고서](../../reports/scholarship-improvement-20261010-semantic-reference-verified/REPORT.md), [초벌 원문 정답](../../reports/scholarship-improvement-20261010-semantic-reference-verified/gold.json), [페이지별 검수표](../../reports/scholarship-improvement-20261010-semantic-reference-verified/REVIEW.md), [미해결 검수 목록](../../reports/scholarship-improvement-20261010-semantic-reference-verified/review-backlog.json).
 
 ### 다음 실행 단위 갱신: 원자 입력 계약·미해결 지시의 검토
 
@@ -671,7 +671,7 @@
 - 원문에서 학적사항/직전·전체 성적/두 돌봄대상자/형제자매/가족 소득·수입출처/기타 동거가족의 9개 묶음을 25개 값으로 나눴다. 예측 목록과 생산 복원 함수를 사용하지 않고 원문 기록과 지시에서 기준을 고정한다.
 - 값별 출처·유형·단위·평점 만점 연결·조건·대상자·문단/셀 목적지와 셀 기록의 바이트 지문을 검사한다. 본문 두 대상자 행과 두 성적 범위를 분리하고 기타 동거가족의 명시 조건을 보존한다. 동의서 조건을 본문 두 번째 사람에게 자동 연결하지 않는다.
 - 저장된 실제 v28 예측 3건 대조에서 75개 값 계약의 미해결 0을 확인했다. 이는 선정된 25개 값의 검사이며 전체 양식/전체 원자 정확도 분모가 아니다. 운영 추출기/승인과 DB는 변경하지 않았다.
-- 결과: [원자 입력 보고서](reports/scholarship-improvement-20261010-atomic-inputs-verified/REPORT.md), [원문 기준](reports/scholarship-improvement-20261010-atomic-inputs-verified/gold.json), [값별 검수표](reports/scholarship-improvement-20261010-atomic-inputs-verified/REVIEW.md), [집계](reports/scholarship-improvement-20261010-atomic-inputs-verified/summary.json). 독립 사람 검수와 복합 값 내부 시각 배치는 미완료다.
+- 결과: [원자 입력 보고서](../../reports/scholarship-improvement-20261010-atomic-inputs-verified/REPORT.md), [원문 기준](../../reports/scholarship-improvement-20261010-atomic-inputs-verified/gold.json), [값별 검수표](../../reports/scholarship-improvement-20261010-atomic-inputs-verified/REVIEW.md), [집계](../../reports/scholarship-improvement-20261010-atomic-inputs-verified/summary.json). 독립 사람 검수와 복합 값 내부 시각 배치는 미완료다.
 
 ### 다음 실행 단위 갱신: 선택·반복 입력의 원자 검증
 
@@ -685,7 +685,7 @@
 - 주거/두 대상자 돌봄/우양 수혜 경험의 4개 묶음·12개 선택지·9개 선택 종속 값과 외부 장학 수혜의 8개 의미 열·4개 원문 행(28셀)을 독립 원문 기준으로 고정했다. 원문 선택 조건/단위/행/기간·셀 지문을 검사한다.
 - 실제 저장 v28 예측 3건의 5개 묶음 감사 미해결 0. 단독 선택 12개+조합 3개의 활성 값, 두 사람 응답 분리, 반복 내역 수 0/1/4/5/1의 수집·이전 값 초기화와 연도 자동 복사 방지를 측정했다. 새 모델/운영 DB 변경은 없다.
 - 실제 양식 필드를 테스트 DB에서 분리한 API로 ‘수혜 있음→없음→있음’과 ‘2개 내역→1개’의 응답 삭제·비활성 입력 차단·이전 버전 거부·재조회 후 재수집·기존 내보내기 차단·새 출력에서 이전 응답 제거를 확인했다. 실제 공고 승인이나 브라우저 E2E를 대체하지 않는다.
-- 결과: [선택·반복 검증 보고서](reports/scholarship-improvement-20261010-choice-repeat-verified/REPORT.md), [원문 기준](reports/scholarship-improvement-20261010-choice-repeat-verified/gold.json), [집계](reports/scholarship-improvement-20261010-choice-repeat-verified/summary.json). 전체 정답·독립 사람 검수·원본 내부 배치 완료는 false로 유지한다.
+- 결과: [선택·반복 검증 보고서](../../reports/scholarship-improvement-20261010-choice-repeat-verified/REPORT.md), [원문 기준](../../reports/scholarship-improvement-20261010-choice-repeat-verified/gold.json), [집계](../../reports/scholarship-improvement-20261010-choice-repeat-verified/summary.json). 전체 정답·독립 사람 검수·원본 내부 배치 완료는 false로 유지한다.
 
 ### 다음 실행 단위 갱신: 제출·동의·직접 작성 계약
 
@@ -701,7 +701,7 @@
 - 실제 양식 필드를 분리한 테스트 DB/API에서 주민번호·날짜·서명 입력 거부, 준비 상태/조건 확인의 수집·확정·검토·TXT/DOCX 출력과 수정 시 확인 삭제·버전 충돌·내보내기 차단·재조회 후 새 출력을 검증했다. 출력은 사용자 보고 준비 상태와 실제 검증/첨부/제출 완료를 명시적으로 구분한다.
 - 세 동의의 서로 다른 선택/거부와 두 대상자의 체크 미표시를 유지한다. 한 동의의 정정이 다른 사람/동의 응답을 바꾸지 않으며 추가 대상자 미해당 변경 후 새 출력에서 해당 사람의 정보와 서명 준비 항목이 제외된다. 원문 동의 설명도 TXT/DOCX에 유지한다.
 - 경제 증빙 지시 차이와 신청자 참조를 자동 해결하지 않는다. 신청자 하단 서명의 참조 검토 사유를 제거하지 않았으며 실제 전체 양식의 작성 승인 차단을 재확인했다. 전체 정답/시각 배치/독립 사람 검수 완료는 false로 유지한다.
-- 결과: [제출·동의 검증 보고서](reports/scholarship-improvement-20261010-submission-consent-verified/REPORT.md), [고정 원문 기준](reports/scholarship-improvement-20261010-submission-consent-verified/gold.json), [검수 범위](reports/scholarship-improvement-20261010-submission-consent-verified/REVIEW.md), [집계](reports/scholarship-improvement-20261010-submission-consent-verified/summary.json).
+- 결과: [제출·동의 검증 보고서](../../reports/scholarship-improvement-20261010-submission-consent-verified/REPORT.md), [고정 원문 기준](../../reports/scholarship-improvement-20261010-submission-consent-verified/gold.json), [검수 범위](../../reports/scholarship-improvement-20261010-submission-consent-verified/REVIEW.md), [집계](../../reports/scholarship-improvement-20261010-submission-consent-verified/summary.json).
 
 ### 다음 실행 단위 갱신: 단일 입력·전체 원자 기준 범위 확인
 
@@ -718,7 +718,7 @@
 - 원본 바이트의 새 파싱과 전체 추출 파이프라인 테스트에서 주소의 검토 사유/기본 입력 감사 미해결 1건을 유지한다. 항목 검토 사유와 요약 미해결 수를 지워도 개별 감사로 작성 승인이 차단된다. 기존 DB 저장 양식은 수정하지 않았으며 운영 재파싱 검증이 필요하다.
 - 실제 필드 일부를 테스트 DB/API로 분리해 수집→확인→초안→검토→TXT/DOCX 출력과 본문 이름 정정 시 다른 사람 응답 보존·확인 해제·기존 내보내기 차단·재조회 후 새 출력 갱신을 확인했다. 미확정 주소를 승인된 API 시나리오에 넣거나 실제 공고를 승인하지 않았다.
 - 원문 묶음 목록 60개를 대조한 저장 예측 3건에서 누락/추가/중복은 0이었다. 상세 계약 평가 범위는 52개 묶음이고 미완성 범위는 8개다. 이 목록은 전체 원자 정답이 아니며 52/60을 정확도/합격률로 표시하지 않는다. 주소 보류, 독립 사람 검수, 불확실한 목록/참조/관계/시각 배치 검수는 계속 남는다.
-- 결과: [단일 입력 보고서](reports/scholarship-improvement-20261010-single-inputs-verified/REPORT.md), [원문 기준](reports/scholarship-improvement-20261010-single-inputs-verified/gold.json), [검수 범위](reports/scholarship-improvement-20261010-single-inputs-verified/REVIEW.md), [측정 집계](reports/scholarship-improvement-20261010-single-inputs-verified/summary.json), [새 기본 입력 감사](reports/scholarship-improvement-20261010-single-inputs-verified/fresh-v29-basic-audit.json).
+- 결과: [단일 입력 보고서](../../reports/scholarship-improvement-20261010-single-inputs-verified/REPORT.md), [원문 기준](../../reports/scholarship-improvement-20261010-single-inputs-verified/gold.json), [검수 범위](../../reports/scholarship-improvement-20261010-single-inputs-verified/REVIEW.md), [측정 집계](../../reports/scholarship-improvement-20261010-single-inputs-verified/summary.json), [새 기본 입력 감사](../../reports/scholarship-improvement-20261010-single-inputs-verified/fresh-v29-basic-audit.json).
 
 ### 다음 실행 단위 갱신: 남은 선택 분기·체크리스트 값·자기소개서 계약
 
@@ -735,7 +735,7 @@
 - 본문 성적/경제지원 구간을 체크리스트 응답으로 자동 복사하지 않는다. 각 수급/차상위 선택은 별도 증빙 제출 가능 보고를 요구하고 미해당 구간을 비활성화한다. 선택 변경은 이전 값/증빙 응답을 초기화한다. 사용자 증빙 보고를 실제 파일 검증·첨부 완료로 간주하지 않는다.
 - 실제 양식 필드를 분리한 테스트 DB/API에서 제출 대상 해제→답변 삭제→기존 출력/비활성 입력/이전 버전 차단→재조회·재선택→새 값 수집·확인·TXT/DOCX 출력 및 동일 조건 반복 확인을 검증했다. 가족/경제지원 응답 분리, 제출 불가/증빙 누락 거부, 두 유형 선택 시 각각 새 증빙 수집도 확인했다. 실제 공고 승인/브라우저 E2E를 대체하지 않는다.
 - 체크리스트 비고는 컨트롤을 포함한 문단 템플릿이다. 원본 배치 검토와 셀 기하/시각 배치 미확정 상태를 유지하고 경제증빙 ‘택1’/‘1가지 이상’ 차이를 자동 해석하지 않는다. 생산 감사에서 응답 삭제 정책이 훼손되면 요약 미해결 수를 지워도 개별 감사로 승인을 차단한다.
-- 결과: [분기 검증 보고서](reports/scholarship-improvement-20261010-remaining-branches-verified/REPORT.md), [고정 원문 기준](reports/scholarship-improvement-20261010-remaining-branches-verified/gold.json), [검수 범위](reports/scholarship-improvement-20261010-remaining-branches-verified/REVIEW.md), [집계](reports/scholarship-improvement-20261010-remaining-branches-verified/summary.json). 운영 DB 저장 문서/세션은 변경하지 않았으며 새 추출·재파싱 결과부터 적용된다.
+- 결과: [분기 검증 보고서](../../reports/scholarship-improvement-20261010-remaining-branches-verified/REPORT.md), [고정 원문 기준](../../reports/scholarship-improvement-20261010-remaining-branches-verified/gold.json), [검수 범위](../../reports/scholarship-improvement-20261010-remaining-branches-verified/REVIEW.md), [집계](../../reports/scholarship-improvement-20261010-remaining-branches-verified/summary.json). 운영 DB 저장 문서/세션은 변경하지 않았으며 새 추출·재파싱 결과부터 적용된다.
 - 이전 원문 묶음 목록 60개 중 상세 계약 평가 범위는 56개로 확장했다. 남은 네 묶음은 자기소개서다. 56/60은 원자 정확도/합격률이 아니며 주소 보류·독립 사람 검수·미해결 구조/관계/지시와 전체 원자 기준 검증은 계속 필요하다.
 
 ### 다음 실행 단위 갱신: 자기소개서 세부 사실·문항·공통 규칙 계약
@@ -752,7 +752,7 @@
 - 실제 네 문항과 공통 그룹을 테스트 DB에 분리해 누락 확인/초안 거부, 과거 이력 조회/복사 거부, 수집/확인/공통 서식 검토/TXT·DOCX 출력, 응답 정정 후 다른 문항 보존·초안/검토 초기화·기존 출력/이전 버전 차단·재조회·새 출력 갱신을 검증했다. 실제 전체 공고 승인은 하지 않았다.
 - 남은 결함을 실제 API로 재현했다. ‘평소 어떤 돌봄을 얼마나 자주 제공하는지’에 ‘병원에 동행합니다.’만 답해도 저장되어 빈도를 따로 확보하지 못한다. 질문 출처 연결/비어 있지 않은 답변만으로 복합 사실 완료를 주장할 수 없다. 학업/생계 영향과 이전 지원 내용/기관에도 같은 위험이 있다.
 - 상세 계약 범위는 기존 원문60개 묶음까지 지정되었지만60/60은 정확도/전체 원자 완료가 아니다. 복합 응답 완전성·주소/목록/참조/관계/지시·원본 배치·독립 사람 검수는 계속 미완료다.
-- 결과: [자기소개서 보고서](reports/scholarship-improvement-20261010-essays-verified/REPORT.md), [고정 원문 기준](reports/scholarship-improvement-20261010-essays-verified/gold.json), [검수 범위](reports/scholarship-improvement-20261010-essays-verified/REVIEW.md), [측정 집계](reports/scholarship-improvement-20261010-essays-verified/summary.json).
+- 결과: [자기소개서 보고서](../../reports/scholarship-improvement-20261010-essays-verified/REPORT.md), [고정 원문 기준](../../reports/scholarship-improvement-20261010-essays-verified/gold.json), [검수 범위](../../reports/scholarship-improvement-20261010-essays-verified/REVIEW.md), [측정 집계](../../reports/scholarship-improvement-20261010-essays-verified/summary.json).
 
 ### 다음 실행 단위 갱신: 복합 서술 응답의 사실별 수집
 
@@ -767,7 +767,7 @@
 - 기존 지원 여부는 ‘지원 있음’/‘지원 없음’ 서비스 응답으로 명시 확인한다. 원본 표시 선택지를 추가하는 것이 아니다. 지원 있음에만 내용/기관을 수집하고 현재 필요한 지원은 두 경우 모두 묻는다. 지원 여부 변경은 해당 분기 응답을 삭제/확인 해제하며 재선택 후 새로 수집한다. 비활성 슬롯의 직접 입력은 거부한다.
 - 기존 복합 응답과 자유 형식 지원 여부는 미확정 참고 자료로 보관하고 새 사실로 복제하지 않는다. 재조회 시 부족한 새 사실을 묻고 기존 초안/검토 완료를 숨긴다. 추가 수집 전 생성/검토/저장/내보내기를 차단한다. GET은 저장 데이터를 바꾸지 않으며 후속 수정/대화 때 버전 검사와 함께 정규화/초안 무효화를 저장한다.
 - 실제 네 문항을 분리한 테스트 DB/API에서 지원 있음→없음→있음, 다른 문항 보존, 비활성 입력/이전 버전/기존 출력 거부와 새 출력 갱신을 검증했다. 과거 방식의 확정 응답/검토 초안을 가진 세션도 재현해 응답 자동 복제 없이 추가 사실 수집 후 TXT/DOCX 출력이 갱신되는지 확인했다. 원문 질문·공통 규칙·이력 복사 금지와 기존 승인 차단은 유지한다.
-- 결과: [사실별 수집 보고서](reports/scholarship-improvement-20261010-essay-collection-verified/REPORT.md), [고정 기준](reports/scholarship-improvement-20261010-essay-collection-verified/gold.json), [집계](reports/scholarship-improvement-20261010-essay-collection-verified/summary.json).
+- 결과: [사실별 수집 보고서](../../reports/scholarship-improvement-20261010-essay-collection-verified/REPORT.md), [고정 기준](../../reports/scholarship-improvement-20261010-essay-collection-verified/gold.json), [집계](../../reports/scholarship-improvement-20261010-essay-collection-verified/summary.json).
 - 이 보완은 특정 복합 문장의 수집 누락을 줄인다. 분리 질문에 대한 자유 응답의 의미 충족/진실성, 모든 복합 문장 처리, 전체 원자·시각 배치·독립 사람 검수 완료를 뜻하지 않는다.
 
 ### 다음 실행 단위 갱신: 서술 응답 확인 기준과 미해결 원문 검수
@@ -784,7 +784,7 @@
 - 문항 확인 질문은 각 원문 질문/표시 이름과 실제 수집 답변을 함께 보여준다. 답변이 해당 질문을 설명하고 이번 신청의 본인 사실인지 대조한 뒤 확인하도록 요청한다. 확인 전 생성은 차단된다. 문항 확인 단계의 ‘네’는 사실 입력과 구별한다.
 - 이전 방식으로 저장된 확정 비사실 응답도 미확정 참고 자료로 옮겨 다시 묻는다. 조회는 운영 저장 데이터에 쓰지 않는다. 새 정보 수집 전 기존 초안/검토 완료 표시 및 검토/저장/내보내기를 차단하고 다른 문항 답변은 보존한다. 추가 수집/확인/재생성/검토 후TXT/DOCX 출력 갱신을 검증했다.
 - 고정 비사실10/짧은 사실5 사례를 저장 실제v28 양식 필드3건과 대조해 실행별 기대 동작 불일치0. 이는 현재 규칙의 고정 사례 검사이며 새 실제 모델 실행/전체 의미 정확도 평가가 아니다. ‘오늘 날씨가 맑습니다’ 같은 임의의 긴 문장은 형식 검사만으로 관련성을 판단하지 못한다는 경계도 측정했다. 의미/진실성 자동 검증 완료와 독립 사람 검수는false로 유지한다.
-- 결과: [응답 확인 보고서](reports/scholarship-improvement-20261010-essay-responses-verified/REPORT.md), [고정 사례](reports/scholarship-improvement-20261010-essay-responses-verified/gold.json), [집계](reports/scholarship-improvement-20261010-essay-responses-verified/summary.json).
+- 결과: [응답 확인 보고서](../../reports/scholarship-improvement-20261010-essay-responses-verified/REPORT.md), [고정 사례](../../reports/scholarship-improvement-20261010-essay-responses-verified/gold.json), [집계](../../reports/scholarship-improvement-20261010-essay-responses-verified/summary.json).
 
 ### 다음 실행 단위 갱신: 미해결 원문 구조/지시 검수와 승인 차단 대조
 
@@ -800,7 +800,7 @@
 - 원본 새 생산 파이프라인에서154/1056과276/383의 두 지시 검토 항목을 기록했다. 주소 기본 연락처 감사와 신청자 동의 참조도 유지한다. 저장 실제v28 예측3건에는 이 독립 지시 감사가 없었다. 새 추출은 빈 모델 응답을 사용한 원본 native 파이프라인이며 신규 실제 모델 실행 평가가 아니다.
 - 네 검토 사유(주소/참조/두 지시)를 각각 분리해 오류 목록/미해결 집계0 및 정확한 검토fingerprint에서도 개별 감사로 작성이 차단됨을 측정했다. 새 두 지시 감사의 테스트 DB/API에서 관리자 원문 조회/승인409, 기존·재시작 대화blocked, 추천→선택 후blocked 페이지/질문 미표시 및 답변/수정/초안/검토/저장/내보내기409를 확인했다. 전체 실제 공고를 승인하지 않았다.
 - ‘내외’/‘이내’와 ‘택1’/‘1가지 이상’을 양립 불가능한 모순으로 확정하지 않는다. 현재 처리 목적은 근거 없이 한쪽을 자동 채택하지 않도록 두 지시의 검토를 남기는 것이다. 실제 검수 결정 등록/반영 흐름과 기존DB 재파싱은 후속 작업이다.
-- 결과: [통합 검수표](reports/scholarship-improvement-20261010-review-backlog-verified/REVIEW.md), [검증 보고서](reports/scholarship-improvement-20261010-review-backlog-verified/REPORT.md), [고정 원문 기준](reports/scholarship-improvement-20261010-review-backlog-verified/gold.json), [현재 원본 추출](reports/scholarship-improvement-20261010-review-backlog-verified/fresh-v31-extraction.json), [집계](reports/scholarship-improvement-20261010-review-backlog-verified/summary.json).
+- 결과: [통합 검수표](../../reports/scholarship-improvement-20261010-review-backlog-verified/REVIEW.md), [검증 보고서](../../reports/scholarship-improvement-20261010-review-backlog-verified/REPORT.md), [고정 원문 기준](../../reports/scholarship-improvement-20261010-review-backlog-verified/gold.json), [현재 원본 추출](../../reports/scholarship-improvement-20261010-review-backlog-verified/fresh-v31-extraction.json), [집계](../../reports/scholarship-improvement-20261010-review-backlog-verified/summary.json).
 
 ### 다음 실행 단위 갱신: 실제 신규 반복·추가 양식 평가 범위 확장
 
@@ -817,7 +817,7 @@
 - 최종 v33은 v32와 동일 파싱 입력4공고로 새 모델 호출13회: 마감 날짜4/4, 명시 시각0/1, 검수 조건2/8. 첨부6/6·연결 자료12/12를 회수했지만 OCR 검토5건·XLS 객체 검토1건이 남았다. 기존 양식 라벨 상한44/45, 역할 라벨34/34는 제한된 기준이며 전체 정확도 또는100% 완료가 아니다.
 - 시트 필드 수는61→64→51로 변동했다. 독립 시트 정답 기준이 없어 정확도로 계산하지 않는다. 반복 구조·중복·누락이 다음 보완 대상이다.
 - 신규17개를 포함한 전체1,086개 테스트 및 Python 컴파일 통과. 운영DB와 프런트엔드는 변경하지 않았다.
-- 결과: [실제 호출 보고서](reports/scholarship-improvement-20261010-actual-verified/REPORT.md), [실행별 측정/감사 집계](reports/scholarship-improvement-20261010-actual-verified/summary.json), [최종 실제 실행](reports/scholarship-improvement-20261010-v33-actual/run.json).
+- 결과: [실제 호출 보고서](../../reports/scholarship-improvement-20261010-actual-verified/REPORT.md), [실행별 측정/감사 집계](../../reports/scholarship-improvement-20261010-actual-verified/summary.json), [최종 실제 실행](../../reports/scholarship-improvement-20261010-v33-actual/run.json).
 
 ### 다음 실행 단위 갱신: 조건 근거·종료 시각·시트 구조
 
@@ -834,7 +834,7 @@
 - 실제 재측정: 검수 조건2/8→7/8, 마감 날짜4/4 유지, 시각0/1. 양식 라벨 상한45/45·역할 라벨34/34는 기존 제한된 지표이며 전체 정확도가 아니다. 미복원 조건은22번 소득 구간: 값[0,1,2,3]은 제안됐지만 fact_evidence가 없어 안전하게 보류했다. 요약 설명의 정확한 인용과 전체 복합 자격 조건도 미완료다.
 - 시트 입력란은 이번66개로 추출되어 실행별61/64/51/66 변동이 계속된다. 독립 시트 정답 기준과 반복 구조 검증 전까지 전체 정확도로 계산하지 않는다.
 - 신규28개 포함 전체1,114개 테스트 및 Python 컴파일 통과. 프런트엔드/운영DB 변경 없음.
-- 결과: [조건 표기 보고서](reports/scholarship-improvement-20261011-facts-verified/REPORT.md), [후보별 인용/값 실패 진단 및 측정](reports/scholarship-improvement-20261011-facts-verified/summary.json), [새 실제 실행](reports/scholarship-improvement-20261011-v34-actual/run.json).
+- 결과: [조건 표기 보고서](../../reports/scholarship-improvement-20261011-facts-verified/REPORT.md), [후보별 인용/값 실패 진단 및 측정](../../reports/scholarship-improvement-20261011-facts-verified/summary.json), [새 실제 실행](../../reports/scholarship-improvement-20261011-v34-actual/run.json).
 
 ### 다음 실행 단위 갱신: 미제출 조건 근거 및 종료 시각
 
@@ -851,7 +851,7 @@
 - 동일 원본/파싱 입력/정답 기준4공고의 새 모델13청크 모두 성공: 마감 날짜4/4, 명시 시각0/1→1/1, 검수 조건7/8 유지. 명시 시각 기준1건을 전체 시간 정확도로 일반화하지 않는다. 라벨 상한45/45·역할 라벨34/34도 제한된 기존 지표다.
 - 실제 평가 후 수집 경로의 충돌 방지를 추가했다. 시각 충돌 시 기존 목록 날짜를 지우고 deadline_raw 정규화로 날짜를 다시 채우지 않는다. 테스트 DB의 일간 수집→저장 결과에서 날짜없음/검토 상태를 확인했다. 이 분기는 실제 모델 성능 분모에 포함하지 않는다.
 - 신규23개 포함 전체1,137개 테스트와 Python 컴파일 통과. 실제 온라인 신청 화면/다른 시간대/영업일·모호한 시각 처리, 소득 근거 누락, 독립 엑셀 기준/반복 구조는 미완료다. 엑셀 입력란은 이번65개로 계속 변동한다. 운영DB/프런트엔드는 변경하지 않았다.
-- 결과: [종료 시각 보고서](reports/scholarship-improvement-20261011-times-verified/REPORT.md), [재생/실제 측정 집계](reports/scholarship-improvement-20261011-times-verified/summary.json), [새 실제 실행](reports/scholarship-improvement-20261011-v35-actual/run.json).
+- 결과: [종료 시각 보고서](../../reports/scholarship-improvement-20261011-times-verified/REPORT.md), [재생/실제 측정 집계](../../reports/scholarship-improvement-20261011-times-verified/summary.json), [새 실제 실행](../../reports/scholarship-improvement-20261011-v35-actual/run.json).
 
 ### 다음 실행 단위 갱신: 소득 조건 근거 확보와 시트 원문 기준
 
@@ -867,7 +867,7 @@
 - 보완된 fact에 원문 인용·위치/블록·문서 SHA·이유를 기록하고 추적 로그에 fact_evidence_recoveries를 남긴다. 모델 candidate의 인용 누락 상태는 그대로 보존한다. 저장 v35 응답 재생은 새 호출0회이며 같은 원문 세 블록에서 복원을 확인했다.
 - 동일 원본/파싱 입력/정답 기준4공고의 실제 모델13청크 모두 성공했다. 실제 누락 인용 보완1건, 검수 조건7/8→8/8, 마감 날짜4/4와 명시 시각1/1 유지. 기존 제한된 라벨 상한45/45·역할 라벨34/34도 유지했다. 8개 조건의 일치를 전체 서비스 정확도·전체 복합 신청 자격 충족·독립 사람 검수 완료로 주장하지 않는다.
 - 신규21개 포함 전체1,158개 테스트와 Python 컴파일 통과. 원본/정답 기준/운영DB/프런트엔드 변경 없음. OCR 저신뢰도/문맥 누락 검토는 유지하며 전체 공고를 승인하지 않았다. 엑셀 입력란은 이번66개로 변동이 계속된다.
-- 결과: [소득 근거 보고서](reports/scholarship-improvement-20261011-income-verified/REPORT.md), [원문 보완/재생/실제 측정](reports/scholarship-improvement-20261011-income-verified/summary.json), [새 실제 실행](reports/scholarship-improvement-20261011-v36-actual/run.json).
+- 결과: [소득 근거 보고서](../../reports/scholarship-improvement-20261011-income-verified/REPORT.md), [원문 보완/재생/실제 측정](../../reports/scholarship-improvement-20261011-income-verified/summary.json), [새 실제 실행](../../reports/scholarship-improvement-20261011-v36-actual/run.json).
 
 ### 다음 실행 단위 갱신: 엑셀 원문 기준·반복 구조
 
@@ -883,7 +883,7 @@
 - 저장 실제 예측6건의 공고 전체 필드는61/64/51/66/65/66개, 추천서는12/15/15/15/15/15개, 신상카드는49/49/36/51/50/51개였다. 자격/수상/가족 작성 행의 좌표에 직접 연결된 필드는 모두0이며 네 표의 반복 수집 명세도 없었다. 학력 작성 좌표에는 실행별13개 또는0개 후보가 있었지만 이를 전체 원자 회수율로 계산하지 않는다.
 - 발견한 구조 결함: 기존 파서는 글자가 있는 셀만 모델에 전달한다. 빈 작성 행/셀의 위치가 사라져 헤더/고정 문구를 입력란으로 혼용하고 반복 작성 영역을 복원하지 못한다. blocks-v5의 spreadsheet_inventory는 빈 병합/서식 셀을 별도 구조로 보존한다. 기존 텍스트 블록은 유지하며 빈 영역을 자동 사용자 입력으로 바꾸지 않는다. 이 단계는 아직 모델에 구조를 전달하거나 반복 표 명세를 복원한 단계가 아니다.
 - 신규5개 포함 전체1,163개 테스트와 Python 컴파일 통과. 생산 파서는blocks-v5로 갱신했으며 추출기는structured-v36이다. 신규 실제 모델 호출/실시간 수집/운영DB/프런트엔드 변경은 없다. 기존blocks-v4 저장 입력을 다음 실제 반복의 동일 파서 입력으로 재사용할 수 없으므로 새 파싱 기준을 확보해야 한다. XLS 객체 검토 및 승인 차단은 유지한다.
-- 결과: [엑셀 구조 보고서](reports/scholarship-improvement-20261011-spreadsheet-source-verified/REPORT.md), [원문 구조 미리보기](reports/scholarship-improvement-20261011-spreadsheet-source-verified/geometry.html), [고정 원문 기준](reports/scholarship-improvement-20261011-spreadsheet-source-verified/gold.json), [새 생산 파싱](reports/scholarship-improvement-20261011-spreadsheet-source-verified/fresh-parsed.json), [저장 실제 대조](reports/scholarship-improvement-20261011-spreadsheet-source-verified/summary.json).
+- 결과: [엑셀 구조 보고서](../../reports/scholarship-improvement-20261011-spreadsheet-source-verified/REPORT.md), [원문 구조 미리보기](../../reports/scholarship-improvement-20261011-spreadsheet-source-verified/geometry.html), [고정 원문 기준](../../reports/scholarship-improvement-20261011-spreadsheet-source-verified/gold.json), [새 생산 파싱](../../reports/scholarship-improvement-20261011-spreadsheet-source-verified/fresh-parsed.json), [저장 실제 대조](../../reports/scholarship-improvement-20261011-spreadsheet-source-verified/summary.json).
 
 ### 다음 실행 단위 갱신: 엑셀 반복 표 명세·구조 전달
 
@@ -899,7 +899,7 @@
 - 누락된 인벤토리·SHA/헤더/빈 칸/숨김/병합 불일치·원본 필드 연결 손실은 native_spreadsheet_repeat_audit로 기록한다. 검토 fingerprint가 있어도 각 감사의 미해결 항목이 작성 승인을 차단한다. 전체 실제 공고를 승인하거나 XLS 객체/원본 배치 검토를 해제하지 않았다.
 - 이전에 고정한 원문 구조 기준을 그대로 사용해 새 blocks-v5 파싱 및 실제 모델3회(12청크)를 측정했다. 같은 파싱 입력에서 세 표의11행46셀 연결 불일치0, 감사 미해결0이 세 번 유지됐다. 세 반복은 서로 다른 세 양식이 아니다. 공고 전체 필드는41/41/55개로 아직 변동하며 학력/추천서 등 나머지 항목이 미완료다. 마감 날짜1/1·기존 검수 조건3/3은 각 실행에서 유지했다.
 - 신규11개 포함 전체1,174개 테스트 및 Python 컴파일 통과. 프런트엔드/운영DB 변경 없음. XLS/XLSX 원본 채움, 원본 그림/인쇄 배치와 독립 사람 검수는 미완료다.
-- 결과: [엑셀 연결 보고서](reports/scholarship-improvement-20261011-spreadsheet-connected/REPORT.md), [실제 반복/원문 대조](reports/scholarship-improvement-20261011-spreadsheet-connected/summary.json), [첫 실제 실행](reports/scholarship-improvement-20261011-v37-actual-r1/run.json).
+- 결과: [엑셀 연결 보고서](../../reports/scholarship-improvement-20261011-spreadsheet-connected/REPORT.md), [실제 반복/원문 대조](../../reports/scholarship-improvement-20261011-spreadsheet-connected/summary.json), [첫 실제 실행](../../reports/scholarship-improvement-20261011-v37-actual-r1/run.json).
 
 ### 다음 실행 단위 갱신: 학력 표의 고정 문구/작성 칸 연결
 
@@ -915,7 +915,7 @@
 - 인벤토리/원본 SHA·학교명/년월/구분 문구·병합/숨김·필드 명세의 누락·불일치는 별도 native_spreadsheet_education_audit로 기록하고 검토 fingerprint가 있어도 작성 승인을 차단한다. 시트 명세의 병합 비교에서도 행별 목적지/선택지/적용 여부 명세 전체를 비교하도록 보완했다.
 - 동일한 blocks-v5 저장 파싱 입력의 새 실제 모델3회(총12청크) 모두 성공했다. 변경하지 않은 이전 원문 구조 기준에서 학력5행25셀 불일치0과 기존 세 표11행46셀 불일치0을 세 번 확인했다. 총16행71셀은 물리적 연결 범위이며 전체 입력 정확도의 분모가 아니다. 마감 날짜1/1·기존 검수 조건3/3도 각 실행에서 유지했다. 전체 공고 필드는38/37/37개로 여전히 변동하며 추천서 등은 미완료다.
 - 신규14개 포함 전체1,188개 테스트 및 Python 컴파일 통과. 독립 사람 검수·원본 Excel 채움·XLS 객체/그림/인쇄 배치 검토는 미완료이며 전체 실제 공고를 승인하지 않았다. 운영DB/프런트엔드 변경 없음.
-- 결과: [학력 연결 보고서](reports/scholarship-improvement-20261011-education-connected/REPORT.md), [실제 측정/원문 대조](reports/scholarship-improvement-20261011-education-connected/summary.json), [첫 실제 실행](reports/scholarship-improvement-20261011-v38-actual-r1/run.json).
+- 결과: [학력 연결 보고서](../../reports/scholarship-improvement-20261011-education-connected/REPORT.md), [실제 측정/원문 대조](../../reports/scholarship-improvement-20261011-education-connected/summary.json), [첫 실제 실행](../../reports/scholarship-improvement-20261011-v38-actual-r1/run.json).
 
 ### 다음 실행 단위 갱신: 추천서 복합 인적사항·추천인 연결
 
@@ -925,7 +925,7 @@
 
 ### 잔여 계획 전체 범위 구현·측정 및 판정 갱신 (2026-10-11)
 
-사용자의 전체 잔여 작업 지시에 따라 여섯 묶음의 구현·실제 수집/모델 측정·DB 정리·브라우저 검증·독립 검수 자료 준비를 함께 진행했다. **전체 완료 및 99% 정확도 달성으로 표시하지 않는다.** 자세한 완료/미충족 기준은 [통합 보고서](reports/scholarship-completion-20261011/REPORT.md)에 기록했다.
+사용자의 전체 잔여 작업 지시에 따라 여섯 묶음의 구현·실제 수집/모델 측정·DB 정리·브라우저 검증·독립 검수 자료 준비를 함께 진행했다. **전체 완료 및 99% 정확도 달성으로 표시하지 않는다.** 자세한 완료/미충족 기준은 [통합 보고서](../../reports/scholarship-completion-20261011/REPORT.md)에 기록했다.
 
 - 추천서 XLSX를 원본 SHA·병합/빈 셀·학생/추천인 역할·인쇄 영역과 연결했다. 11개 그룹·12개 세부 항목 및 추천사유/서명/날짜 수동 영역을 구분한다. 실제 3회에서 총 33/33/33개 필드, 해당 연결 범위 불일치0.
 - 원문 인용에 묶인 복합 AND/OR/NOT 자격과 대안별 학점·만점·예외·추가 질문을 구현하고 관리자 검수 API/화면에 연결했다. 원문/조건 수정 시 기존 작성 세션을 무효화한다. 실제 공고 조건 전체의 자동 추출 완료는 아니다.
@@ -938,4 +938,4 @@
 
 남은 완료 조건은 **원문 OCR/전체 입력·배치 및 변동 보완, 독립 전체 정답·실제 복합 조건 검수, 정기 수집2회/24시간 관찰, 승인된 전체 양식3개와 배포 환경 검증**이다. 독립 검수자를 자동으로 대신하거나 예정 작업을 완료로 기록하지 않는다.
 
-최종 확인: structured-v41 전체 회귀1,229개·실제 HTTP 브라우저3개 통과. 우양 HWP의 제목 중복 수정 후 실제 모델3회는60/60/60개, 저장 필드 전체 구조 일치, 체크리스트7개·표 제목 입력0개다. 원문 마감/조건 OCR 누락·전체 독립 검수 차단은 유지했다. 결과는 [통합 보고서](reports/scholarship-completion-20261011/REPORT.md)와 [체크리스트 실제 반복](reports/scholarship-completion-20261011/checklist-repeat-summary.json)에 기록했다.
+최종 확인: structured-v41 전체 회귀1,229개·실제 HTTP 브라우저3개 통과. 우양 HWP의 제목 중복 수정 후 실제 모델3회는60/60/60개, 저장 필드 전체 구조 일치, 체크리스트7개·표 제목 입력0개다. 원문 마감/조건 OCR 누락·전체 독립 검수 차단은 유지했다. 결과는 [통합 보고서](../../reports/scholarship-completion-20261011/REPORT.md)와 [체크리스트 실제 반복](../../reports/scholarship-completion-20261011/checklist-repeat-summary.json)에 기록했다.

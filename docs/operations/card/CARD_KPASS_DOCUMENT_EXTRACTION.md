@@ -30,8 +30,8 @@
 
 실제 복원 결과:
 
-- [상세 안내 텍스트](reports/kpass-document-20261017/kpass-disclaimer.txt)
-- [문구별 원문 위치와 미수집 참조](reports/kpass-document-20261017/evidence.json)
+- [상세 안내 텍스트](../../../reports/kpass-document-20261017/kpass-disclaimer.txt)
+- [문구별 원문 위치와 미수집 참조](../../../reports/kpass-document-20261017/evidence.json)
 
 `benefit_rules_not_extracted`, `not_publicly_approved`, `linked_documents_not_collected`를 명시한다. 추가 카드·혜택·보유 카드 연결이나 실제 결제는 생성하지 않았다.
 

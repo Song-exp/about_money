@@ -4,7 +4,7 @@
 
 후속 구현 현황: [출처·상품 발견·예약 수집](CARD_COLLECTION_RUNBOOK.md), [조건 추출](CARD_BENEFIT_EXTRACTION.md), [승인·지도 게시](CARD_PUBLICATION_RUNBOOK.md), [지도 보유 카드 등록](CARD_REGISTRATION_RUNBOOK.md), [관리자 검토·재검증](CARD_REVIEW_RUNBOOK.md)을 구현했다. [토스 첫 로컬 게시](CARD_TOSS_LOCAL_RELEASE.md)로 프로그램 1개를 매장 9곳에 연결했다. 아래 설계의 전체 정규화 스키마·전체 카드사 수집·주간 설명서 대조·시즌 후속 탐색·운영 배포까지 완료한 상태는 아니다.
 
-참고: [수집 대상](CARD_ISSUER_COLLECTION_SCOPE.md), [8개 상품의 혜택 기간 조사](CARD_BENEFIT_REFRESH_PLAN.md), [현재 운영 파이프라인](MAP_PIPELINE_RUNBOOK.md).
+참고: [수집 대상](CARD_ISSUER_COLLECTION_SCOPE.md), [8개 상품의 혜택 기간 조사](CARD_BENEFIT_REFRESH_PLAN.md), [현재 운영 파이프라인](../map/MAP_PIPELINE_RUNBOOK.md).
 
 구현 진행: 상품 후보·출처·원문·실행 이력 기반과 신한/BC 부분 목록 발견·예약 수집을 연결했다. 신한 공개 목록에서 신규 후보 24개를 실제 발견했다. 적용 결과와 실제 수집 제한, 실행 방법은 [카드 수집 운영 문서](CARD_COLLECTION_RUNBOOK.md)에 기록한다. 아래 목표 스키마 전체가 구현된 상태는 아니다.
 
