@@ -48,14 +48,22 @@ def _crawl_scholarships() -> dict:
         db.close()
 
 
+def _seed_or_skip(seed) -> dict:
+    """수집 데이터 파일은 저장소에 없다. 파일이 없으면 그 시드만 건너뛴다."""
+    try:
+        return seed()
+    except FileNotFoundError as exc:
+        return {"skipped": True, "reason": f"데이터 파일 없음: {exc}"}
+
+
 def initialize_all(scholarship_mode: ScholarshipMode = "sample") -> dict:
     """매장·카테고리 매장·카드 혜택·장학금을 순서대로 준비한다."""
     init_db()
     result = {
         "stores": seed_stores(),
         "category_stores": seed_category_stores(),
-        "local_benefits": seed_local_benefits(),
-        "card_benefits": seed_card_benefits(),
+        "local_benefits": _seed_or_skip(seed_local_benefits),
+        "card_benefits": _seed_or_skip(seed_card_benefits),
         "boards": seed_boards(),
     }
 

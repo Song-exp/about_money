@@ -16,9 +16,10 @@ RUN python -m playwright install --with-deps chromium && chmod -R a+rX /opt/play
 COPY alembic.ini ./
 COPY migrations migrations
 COPY app app
-# 시드가 읽는 원본 데이터
-COPY data/card_benefits_202608.json data/card_benefits_flat_202608.json data/
-COPY data/map_card_pipeline_policies.json data/
+# 시드가 읽는 원본 데이터. 카드 혜택 수집 파일(card_benefits_*202608.json)은 저장소에
+# 포함하지 않으므로, 적재하려면 빌드 전에 data/ 에 넣어 둔다. 와일드카드는 맞는
+# 파일이 없으면 건너뛰므로 파일이 없어도 빌드는 된다.
+COPY data/map_card_pipeline_policies.json data/card_benefits_*202608.json data/
 COPY legacy/app_mvp.js legacy/
 
 # root 로 돌리지 않는다. 업로드된 문서를 파싱하는 라이브러리(pypdf·olefile·

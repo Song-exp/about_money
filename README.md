@@ -72,4 +72,4 @@ python -m pytest
 - 가맹점: 온누리상품권·서울Pay+·제로페이 공개 가맹점 목록, 학생 제휴 공지
 - 카드 혜택: 각 카드사 공개 상품 안내서. 수집·검수 절차는 [docs/operations](docs/operations/) 참고
 - API 키·운영 DB는 포함하지 않는다.
-- 수집한 혜택·가맹점 데이터(`data/`의 혜택 CSV·JSON, `app/data/local_benefits.json`, `benefits*.json`, `local_currency_merchants.json`, `data.js`)는 저장소에 포함하지 않는다. 시드 스크립트(`init_all`)와 Docker 빌드는 이 파일들을 직접 준비해야 동작한다. `reports/`의 공고 캡처·정답 파일도 같다.
+- 수집한 혜택·가맹점 데이터(`data/`의 혜택 CSV·JSON, `app/data/local_benefits.json`, `benefits*.json`, `local_currency_merchants.json`, `data.js`)는 저장소에 포함하지 않는다. 파일이 없으면 `init_all`은 해당 시드(제휴·지역화폐 가맹점, 카드 혜택)만 건너뛰고, Docker 빌드도 그대로 된다. 적재하려면 파일을 직접 준비해 같은 경로에 둔다. `reports/`의 공고 캡처·정답 파일도 같다.
