@@ -51,3 +51,17 @@ _backup/
 /경희꿈도전장학_활동계획서.md
 # 발표·문서·수집 현황 등 로컬 전용 문서는 저장소에 올리지 않는다.
 /문서/
+
+# 수집 데이터 — 저장소에 올리지 않는다
+/benefits*.json
+/local_currency_merchants.json
+/data.js
+/legacy/benefits*.json
+/legacy/local_currency_merchants.json
+/legacy/data.js
+/app/data/local_benefits.json
+/data/benefits_*.csv
+/data/card_benefits_*
+/data/stores_location.csv
+/data/legacy/
+/reports/scholarship-*/
